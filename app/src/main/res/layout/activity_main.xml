@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Warranty Vault"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/itemInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Item (e.g. Laptop)"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/purchaseInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Purchase date YYYY-MM-DD"
+        android:inputType="date" />
+
+    <EditText
+        android:id="@+id/monthsInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Warranty months (e.g. 24)"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/returnInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Return window days (e.g. 30)"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/receiptInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Receipt ref or store note"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/addButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save and schedule reminder" />
+
+    <TextView
+        android:id="@+id/emptyLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:text="No items yet." />
+
+    <ListView
+        android:id="@+id/warrantyList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>
