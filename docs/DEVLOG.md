@@ -3,3 +3,6 @@
 ## v0.2.0 — 2019-12-24
 - document warranty vault add manifest permissions and receipt entry layout implementation notes in DEVLOG
 
+## v0.4.0 — 2023-07-16
+- prepare warranty vault add Warranty model and basic expiry rules implementation notes in DEVLOG
+

@@ -4,11 +4,13 @@
 
 **Stack:** App Dev - Android Studio
 
-**Status:** v0.2.0 development checkpoint (2019-12-24)
+**Status:** v0.4.0 development checkpoint (2023-07-16)
 
 ## Recent checkpoints
 - v0.1.0 (2019-12-22): warranty vault scaffold Gradle Kotlin DSL and Android application module
 - v0.2.0 (2019-12-24): document warranty vault add manifest permissions and receipt entry layout implementation notes in DEVLOG
+- v0.3.0 (2023-07-12): warranty vault add manifest permissions and receipt entry layout
+- v0.4.0 (2023-07-16): prepare warranty vault add Warranty model and basic expiry rules implementation notes in DEVLOG
 
 ## Next milestone
-- v0.3.0: warranty vault add manifest permissions and receipt entry layout
+- v0.6.0: warranty vault add Warranty model and basic expiry rules
