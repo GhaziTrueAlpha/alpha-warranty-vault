@@ -6,3 +6,6 @@
 ## v0.4.0 — 2023-07-16
 - prepare warranty vault add Warranty model and basic expiry rules implementation notes in DEVLOG
 
+## v0.5.0 — 2023-07-28
+- polish warranty vault add Warranty model and basic expiry rules implementation notes in DEVLOG
+
