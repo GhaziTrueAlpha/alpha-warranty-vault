@@ -4,14 +4,15 @@
 
 **Stack:** App Dev - Android Studio
 
-**Status:** v0.5.0 development checkpoint (2023-07-28)
+**Status:** v0.9.0 development checkpoint (2023-11-25)
 
 ## Recent checkpoints
-- v0.1.0 (2019-12-22): warranty vault scaffold Gradle Kotlin DSL and Android application module
-- v0.2.0 (2019-12-24): document warranty vault add manifest permissions and receipt entry layout implementation notes in DEVLOG
-- v0.3.0 (2023-07-12): warranty vault add manifest permissions and receipt entry layout
 - v0.4.0 (2023-07-16): prepare warranty vault add Warranty model and basic expiry rules implementation notes in DEVLOG
 - v0.5.0 (2023-07-28): polish warranty vault add Warranty model and basic expiry rules implementation notes in DEVLOG
+- v0.6.0 (2023-08-23): warranty vault add Warranty model and basic expiry rules
+- v0.7.0 (2023-09-20): warranty vault implement private SharedPreferences JSON store
+- v0.8.0 (2023-11-19): warranty vault build basic activity list and add-item flow
+- v0.9.0 (2023-11-25): tighten warranty vault add ReminderReceiver notification channel and pending intent implementation notes...
 
 ## Next milestone
-- v0.6.0: warranty vault add Warranty model and basic expiry rules
+- v0.11.0: warranty vault add ReminderReceiver notification channel and pending intent

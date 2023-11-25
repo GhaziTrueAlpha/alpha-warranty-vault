@@ -9,3 +9,6 @@
 ## v0.5.0 — 2023-07-28
 - polish warranty vault add Warranty model and basic expiry rules implementation notes in DEVLOG
 
+## v0.9.0 — 2023-11-25
+- tighten warranty vault add ReminderReceiver notification channel and pending intent implementation notes...
+
