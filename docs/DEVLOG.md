@@ -12,3 +12,6 @@
 ## v0.9.0 — 2023-11-25
 - tighten warranty vault add ReminderReceiver notification channel and pending intent implementation notes...
 
+## v0.10.0 — 2023-12-13
+- polish warranty vault add ReminderReceiver notification channel and pending intent implementation notes in...
+
