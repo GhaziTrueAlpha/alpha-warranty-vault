@@ -15,3 +15,6 @@
 ## v0.10.0 — 2023-12-13
 - polish warranty vault add ReminderReceiver notification channel and pending intent implementation notes in...
 
+## v0.12.0 — 2025-05-07
+- polish warranty vault add return window reminder dates and expiring-soon states implementation notes in DEVLOG
+
