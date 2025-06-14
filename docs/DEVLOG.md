@@ -18,3 +18,6 @@
 ## v0.12.0 — 2025-05-07
 - polish warranty vault add return window reminder dates and expiring-soon states implementation notes in DEVLOG
 
+## v0.14.0 — 2025-06-14
+- tighten warranty vault schedule alarms and support long-press deletion implementation notes in DEVLOG
+

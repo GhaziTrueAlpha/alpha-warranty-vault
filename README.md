@@ -4,15 +4,15 @@
 
 **Stack:** App Dev - Android Studio
 
-**Status:** v0.12.0 development checkpoint (2025-05-07)
+**Status:** v0.14.0 development checkpoint (2025-06-14)
 
 ## Recent checkpoints
-- v0.7.0 (2023-09-20): warranty vault implement private SharedPreferences JSON store
-- v0.8.0 (2023-11-19): warranty vault build basic activity list and add-item flow
 - v0.9.0 (2023-11-25): tighten warranty vault add ReminderReceiver notification channel and pending intent implementation notes...
 - v0.10.0 (2023-12-13): polish warranty vault add ReminderReceiver notification channel and pending intent implementation notes in...
 - v0.11.0 (2025-05-01): warranty vault add ReminderReceiver notification channel and pending intent
 - v0.12.0 (2025-05-07): polish warranty vault add return window reminder dates and expiring-soon states implementation notes in DEVLOG
+- v0.13.0 (2025-06-09): warranty vault add return window reminder dates and expiring-soon states
+- v0.14.0 (2025-06-14): tighten warranty vault schedule alarms and support long-press deletion implementation notes in DEVLOG
 
 ## Next milestone
-- v0.13.0: warranty vault add return window reminder dates and expiring-soon states
+- v0.16.0: warranty vault schedule alarms and support long-press deletion
