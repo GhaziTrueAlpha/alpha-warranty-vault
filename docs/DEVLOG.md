@@ -21,3 +21,6 @@
 ## v0.14.0 — 2025-06-14
 - tighten warranty vault schedule alarms and support long-press deletion implementation notes in DEVLOG
 
+## v0.15.0 — 2025-06-22
+- outline warranty vault schedule alarms and support long-press deletion implementation notes in DEVLOG
+
