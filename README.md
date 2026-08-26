@@ -4,15 +4,15 @@
 
 **Stack:** App Dev - Android Studio
 
-**Status:** v0.15.0 development checkpoint (2025-06-22)
+**Status:** v0.17.0 development checkpoint (2026-08-26)
 
 ## Recent checkpoints
-- v0.10.0 (2023-12-13): polish warranty vault add ReminderReceiver notification channel and pending intent implementation notes in...
-- v0.11.0 (2025-05-01): warranty vault add ReminderReceiver notification channel and pending intent
 - v0.12.0 (2025-05-07): polish warranty vault add return window reminder dates and expiring-soon states implementation notes in DEVLOG
 - v0.13.0 (2025-06-09): warranty vault add return window reminder dates and expiring-soon states
 - v0.14.0 (2025-06-14): tighten warranty vault schedule alarms and support long-press deletion implementation notes in DEVLOG
 - v0.15.0 (2025-06-22): outline warranty vault schedule alarms and support long-press deletion implementation notes in DEVLOG
+- v0.16.0 (2026-08-22): warranty vault schedule alarms and support long-press deletion
+- v0.17.0 (2026-08-26): document warranty vault add clamped month math sorting and strict rule validation implementation notes in...
 
 ## Next milestone
-- v0.16.0: warranty vault schedule alarms and support long-press deletion
+- v0.19.0: warranty vault add clamped month math sorting and strict rule validation

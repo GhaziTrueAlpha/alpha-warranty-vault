@@ -24,3 +24,6 @@
 ## v0.15.0 — 2025-06-22
 - outline warranty vault schedule alarms and support long-press deletion implementation notes in DEVLOG
 
+## v0.17.0 — 2026-08-26
+- document warranty vault add clamped month math sorting and strict rule validation implementation notes in...
+
