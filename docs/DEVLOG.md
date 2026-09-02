@@ -27,3 +27,6 @@
 ## v0.17.0 — 2026-08-26
 - document warranty vault add clamped month math sorting and strict rule validation implementation notes in...
 
+## v0.18.0 — 2026-09-02
+- prepare warranty vault add clamped month math sorting and strict rule validation implementation notes in...
+
