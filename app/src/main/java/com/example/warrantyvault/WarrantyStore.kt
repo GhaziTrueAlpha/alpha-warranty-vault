@@ -10,19 +10,22 @@ class WarrantyStore(context: Context) {
     fun all(): List<Warranty> {
         val raw = prefs.getString(KEY, "[]") ?: "[]"
         val array = try { JSONArray(raw) } catch (e: Exception) { return emptyList() }
+        val seen = mutableSetOf<String>()
         val result = mutableListOf<Warranty>()
         for (i in 0 until array.length()) {
             val o = array.optJSONObject(i) ?: continue
             val item = Warranty(
-                id = o.optString("id"),
-                item = o.optString("item"),
-                purchaseDate = o.optString("purchaseDate"),
+                id = o.optString("id").trim(),
+                item = o.optString("item").trim(),
+                purchaseDate = o.optString("purchaseDate").trim(),
                 warrantyMonths = o.optInt("warrantyMonths", 0),
                 returnWindowDays = o.optInt("returnWindowDays", 30),
                 reminderDaysBefore = o.optInt("reminderDaysBefore", 14),
-                receiptRef = o.optString("receiptRef")
+                receiptRef = o.optString("receiptRef").trim()
             )
-            if (item.id.isNotBlank() && item.item.isNotBlank()) result.add(item)
+            if (WarrantyRules.validate(item).isNotEmpty()) continue
+            if (!seen.add(item.id)) continue
+            result.add(item)
         }
         return result
     }
@@ -31,13 +34,14 @@ class WarrantyStore(context: Context) {
         if (WarrantyRules.validate(item).isNotEmpty()) return false
         val items = all().filterNot { it.id == item.id }.toMutableList()
         items.add(item)
+        if (items.size > MAX_ITEMS) return false
         return write(items)
     }
 
     fun delete(id: String): Boolean = write(all().filterNot { it.id == id })
 
     fun replaceAll(items: List<Warranty>): Int {
-        val valid = items.filter { WarrantyRules.validate(it).isEmpty() }.distinctBy { it.id }
+        val valid = items.filter { WarrantyRules.validate(it).isEmpty() }.distinctBy { it.id }.take(MAX_ITEMS)
         write(valid)
         return valid.size
     }
@@ -46,8 +50,7 @@ class WarrantyStore(context: Context) {
 
     private fun write(items: List<Warranty>): Boolean {
         return try {
-            prefs.edit().putString(KEY, toJson(items)).apply()
-            true
+            prefs.edit().putString(KEY, toJson(items)).commit()
         } catch (e: Exception) {
             false
         }

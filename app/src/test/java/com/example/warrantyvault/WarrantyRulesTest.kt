@@ -25,11 +25,20 @@ class WarrantyRulesTest {
     }
 
     @Test
+    fun yearBoundaryAcrossLeapAndCommonYearsStaysStable() {
+        assertEquals(LocalDate.of(2027, 2, 28), WarrantyRules.expiryFor("2026-11-30", 3))
+        assertEquals(LocalDate.of(2028, 2, 29), WarrantyRules.expiryFor("2027-11-30", 3))
+        assertEquals(LocalDate.of(2027, 1, 1), WarrantyRules.expiryFor("2026-01-01", 12))
+        assertEquals(LocalDate.of(2024, 2, 29), WarrantyRules.addMonthsClamped(LocalDate.of(2024, 1, 31), 1))
+    }
+
+    @Test
     fun expiryRejectsInvalidInputs() {
         assertNull(WarrantyRules.expiryFor("2026-02-30", 12))
         assertNull(WarrantyRules.expiryFor("2026-1-5", 12))
         assertNull(WarrantyRules.expiryFor("2026-01-05", 0))
         assertNull(WarrantyRules.expiryFor("2026-01-05", 121))
+        assertNull(WarrantyRules.parseDate(null))
     }
 
     @Test
@@ -67,6 +76,8 @@ class WarrantyRulesTest {
         assertFalse(WarrantyRules.validate(item(returnDays = -1)).isEmpty())
         assertFalse(WarrantyRules.validate(item(reminder = 121)).isEmpty())
         assertFalse(WarrantyRules.validate(item(name = "x".repeat(81))).isEmpty())
+        assertFalse(WarrantyRules.validate(item().copy(receiptRef = "r".repeat(121))).isEmpty())
+        assertFalse(WarrantyRules.validate(item().copy(id = " ")).isEmpty())
     }
 
     @Test
