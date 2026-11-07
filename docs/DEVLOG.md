@@ -30,3 +30,6 @@
 ## v0.18.0 — 2026-09-02
 - prepare warranty vault add clamped month math sorting and strict rule validation implementation notes in...
 
+## v0.22.0 — 2026-11-07
+- expand warranty vault finalize activity validation notification permission and sorted display...
+

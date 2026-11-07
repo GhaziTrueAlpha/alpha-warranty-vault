@@ -4,15 +4,15 @@
 
 **Stack:** App Dev - Android Studio
 
-**Status:** v0.18.0 development checkpoint (2026-09-02)
+**Status:** v0.22.0 development checkpoint (2026-11-07)
 
 ## Recent checkpoints
-- v0.13.0 (2025-06-09): warranty vault add return window reminder dates and expiring-soon states
-- v0.14.0 (2025-06-14): tighten warranty vault schedule alarms and support long-press deletion implementation notes in DEVLOG
-- v0.15.0 (2025-06-22): outline warranty vault schedule alarms and support long-press deletion implementation notes in DEVLOG
-- v0.16.0 (2026-08-22): warranty vault schedule alarms and support long-press deletion
 - v0.17.0 (2026-08-26): document warranty vault add clamped month math sorting and strict rule validation implementation notes in...
 - v0.18.0 (2026-09-02): prepare warranty vault add clamped month math sorting and strict rule validation implementation notes in...
+- v0.19.0 (2026-09-12): warranty vault add clamped month math sorting and strict rule validation
+- v0.20.0 (2026-10-22): warranty vault add JUnit tests for leap clamping reminders and sorting
+- v0.21.0 (2026-11-01): warranty vault harden store reads and add leap-boundary rule tests
+- v0.22.0 (2026-11-07): expand warranty vault finalize activity validation notification permission and sorted display...
 
 ## Next milestone
-- v0.19.0: warranty vault add clamped month math sorting and strict rule validation
+- v1.0.0: warranty vault finalize activity validation notification permission and sorted display
